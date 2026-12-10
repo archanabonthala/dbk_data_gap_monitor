@@ -1,0 +1,12 @@
+# Data Gap Monitor - settings template (committed to Git, no real values).
+#
+# Setup: copy this file to gapfinder.properties in the same folder and fill in your values.
+# gapfinder.properties is in .gitignore, so your values are never pushed.
+
+# The app's service principal ID
+# (Compute -> Apps -> <your-app> -> Authorization tab, or App resources -> Service principal)
+app_sp_client_id=<app-service-principal-id>
+
+# Catalog and schema the app reads (the status and control tables)
+catalog=dev_bronze
+gapfinder_schema=dev_bronze.gapfinder

@@ -1,0 +1,18 @@
+# --- Private settings: never push real IDs ------------------------------------
+config/*.properties
+!config/*.properties.example
+
+# --- Databricks export / scratch files -------------------------------------
+manifest.mf
+New Notebook*
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+
+# --- Editors / OS ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+command: ["streamlit", "run", "app.py"]
+
+env:
+  # Filled from the app resources (resource keys must match exactly)
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: LOAD_JOB_ID
+    valueFrom: load-job
+
+  # Where the control and status tables live
+  - name: GAPFINDER_SCHEMA
+    value: dev_bronze.gapfinder
+  # How often to check a running load job (seconds). 10 for 1-2 minute jobs, 30-60 for long jobs.
+  - name: POLL_SECONDS
+    value: "10"
